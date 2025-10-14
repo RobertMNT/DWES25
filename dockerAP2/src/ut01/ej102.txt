@@ -1,0 +1,76 @@
+Ejercicio 102¶
+
+Busca tres ofertas de trabajo de desarrollo de software en Infojobs en la Comunidad Valenciana que citen PHP y anota:
+
+    Empresa + puesto + frameworks PHP + requisitos + sueldo + enlace a la oferta.
+
+1.
+
+Empresa: MELT GROUP
+
+Puesto: Desarrollador/a Senior PHP fullstack
+
+Frameworks PHP: Laravel y/o Symfony
+
+Requisitos: Mínimo 5 años de experiencia en desarrollo full stack con PHP actuales.
+Experiencia scon PHP (Laravel y/o Symfony) y JavaScript orientado a objetos.
+Manejo avanzado de Vue3 y bases de datos MySQL y MongoDB.
+Conocimientos en CSS, SASS o LESS.
+Experiencia con Ubuntu Server y/o CentOS.
+Trabajo con APIs y proyectos de desarrollo a medida (no CMS).
+Residir en Valencia o alrededores.
+
+Sueldo: 27.000€ - 39.000€ Bruto/año
+
+Enlace: https://www.infojobs.net/valencia/desarrollador-senior-php-fullstack/of-i9e64ea796c4af493cff73741602709?applicationOrigin=search-new&page=1&sortBy=RELEVANCE
+
+
+2.
+
+Empresa: KUUPS DESIGN INTERNATIONAL S.L.
+
+Puesto: INGENIERO/A INFORMÁTICO
+
+Frameworks PHP: No especificado
+
+Requisitos:- Estudios: Ingeniería / Grado en informática.
+- Experiencia: No requerida.
+ - Conocimientos necesarios:
+- SQL
+ - PHP
+- HTML
+- Lenguajes programación.
+-Desarrollo Web
+- Business Intelligence
+
+Sueldo: Salario no disponible
+
+Enlace: https://www.infojobs.net/ontinyent/ingeniero-informatico-area-desarrollo-proyectos-ontinyent/of-i063a9ea8594c73b6caa268fd9dd395?applicationOrigin=search-new&page=1&sortBy=RELEVANCE
+
+
+3.
+
+Empresa: NINGBO RAYDAN ESPAÑA SL
+
+Puesto: IT Business Partner
+
+Frameworks PHP: No especificado
+
+Requisitos: Conocimientos
+Funcionales de Microsoft Dynamics 365 Business Central: Finanzas, ventas, compras, marketing, almacenes y proyectos.
+Programación: Extensiones y eventos, C/AL, SQL (T-SQL).
+Instalación y administración de servicios Dynamics 365 Business Central.
+Programación y gestión de comunicaciones WS (protocolos SOAP y REST) dentro del entorno Dynamics 365 Business Central.
+Gestión de ficheros JSON y SML
+Conocimientos de Reporting.
+Conocimientos en Microsoft Power BI, Azure Data Factory (ADF), SQL Server e integración de Power Apps en informes de Power BI. Desarrollo de informes analíticos y cuadros de mando. Procesos ETL. Transformaciones de datos y modelado dentro de Power BI utilizando herramientas como Power Query y DAX. Seguridad de los datos. Acceso basado en roles. Permisos a nivel de usuario dentro de Power BI.
+Metodologías y marcos: Agile, PMP, Microsoft Catalyst, Design Thinking.
+Herramientas de ticketing y gestión IT.
+Valorable
+Conocimientos en programación: PHP, HTML, .NET, Angular JS
+Conocimientos de contabilidad, gestión financiera y logísticos.
+Certificaciones oficiales de Microsoft.
+
+Sueldo: Salario no disponible
+
+Enlace: https://www.infojobs.net/xeraco/it-business-partner/of-i16f5c61a974421ae557617007bf3a1?applicationOrigin=search-new&page=1&sortBy=RELEVANCE

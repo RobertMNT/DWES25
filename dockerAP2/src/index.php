@@ -1,30 +1,11 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <title>Hola IES MRE</title>
-    <style>
-        .center {
-            display: block;
-            margin-left: auto;
-            margin-right: auto;
-            width: 80%;
-        }
-    </style>
-</head>
-<body>
-    <h1  style="text-align: center;">
-        <?= "Hola alumn@s de DAW desde CataDAW"; ?>
-    </h1>
+<?php
+$patron  = '/\d+/';             // uno o más dígitos
+$reemplazo = '#';               // sustituir números por #
+$texto   = 'Tengo 12 perros y 4 gatos';
 
-    <img src="./img/iesmre_fp1.png" alt="IES MRE FP" class="center" style="width:20%;height:20%;">
+$nuevoTexto = preg_replace($patron, $reemplazo, $texto, -1, $count);
 
-    <h1  style="text-align: center;">
-        <?php echo "servidor<br/>Apache + Php + php.ini"; ?>
-    </h1>
-
-    <p style="text-align: center;">
-        <?= "Hoy estamos a " . date("d/m/Y");  ?>
-    </p>
-</body>
-</html>
+echo "Texto original: $texto<br>";
+echo "Texto modificado: $nuevoTexto<br>";
+echo "Reemplazos realizados: $count";
+?>
